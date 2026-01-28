@@ -10,6 +10,8 @@ import Footer from './components/Footer';
 import DSAProfiles from './components/DsaCp';
 import logo from '../public/logo.ico'
 import Image from 'next/image';
+import CollegeClubs from './components/CollegeClubs';
+import ExtracurricularActivities from './components/misc';
 
 /* --- SVG ICONS --- */
 
@@ -388,6 +390,22 @@ export default function HomePage() {
           subtitle="Building thoughtful, high-quality software with structure and intent."
         >
           <Projects />
+        </ContentSection>
+
+        <ContentSection
+          id="collegeClubs"
+          title="College Clubs"
+          subtitle="Below are my involvement with university clubs and committees, showcasing my leadership roles and contributions."
+        >
+          <CollegeClubs />
+        </ContentSection>
+
+        <ContentSection
+          id="misc"
+          title="Extracurricular Activities"
+          subtitle=""
+        >
+          <ExtracurricularActivities />
         </ContentSection>
 
         <Footer />

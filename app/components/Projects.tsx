@@ -4,17 +4,32 @@ import Link from 'next/link';
 import Image from 'next/image';
 import ExpTrk from '../../public/ExpTrk.png'
 import IcnGen from '../../public/IcnGen.jpeg'
+import DJS from '../../public/DJS.png'
 
 export default function Projects() {
   const projectData = [
+      {
+      title: "Distributed Job Scheduler",
+      date: "Jan 2026",
+      description: "Schedule jobs across the distributed system",
+      points: [
+        "Engineered a high-throughput manager-worker architecture in Go, decoupling execution via asynchronous Redis queues.",
+        "Achieved zero-downtime updates using GitOps and cross-platform atomic filesystem swapping.",
+        "Implemented Dockerized worker nodes with graceful shutdowns via context cancellation and strict timeouts.",
+        "Integrated Uber Zap for structured JSON logging, ensuring centralized observability for debugging."
+      ],
+      tech: "Go, Redis, Docker, GitOps",
+      image: DJS,
+      link: "https://github.com/Maxcillius/Distributed-Job-Sceduler"
+    },
     {
       title: "Icon Generator AI",
       date: "Apr 2025",
       description: "Generate unique icons with the power of AI with secure authentication and storage.",
       points: [
-        "Developed a scalable, cloud-hosted icon generation service using Next.js and PostgreSQL.",
-        "Enhanced asset delivery performance by integrating AWS CloudFront, reducing load times by 40%.",
-        "Implemented secure user authentication, Razorpay payments, and S3-backed media management.",
+        "Developed a scalable SaaS for real-time AI icon generation, serving on-demand assets to authenticated users.",
+        "Reduced asset load times by 40% by integrating AWS CloudFront for global content delivery.",
+        "Secured payments via Razorpay and optimized media storage costs using AWS S3 lifecycle policies.",
       ],
       tech: "Next.js, PostgreSQL, AWS S3, CloudFront, Razorpay",
       image: IcnGen,
@@ -25,9 +40,8 @@ export default function Projects() {
       date: "Nov 2024",
       description: "Financial expense tracking web base platform with chart analysis.",
       points: [
-        "Architected a full-stack expense management platform with robust data visualization tools.",
-        "Developed secure and modular REST APIs for transaction entry, categorization, and budget tracking.",
-        "Integrated D3.js to create interactive data visualizations for spending patterns.",
+        "Architected a full-stack platform with modular REST APIs for secure transaction and budget tracking.",
+        "Designed interactive spending dashboards using D3.js to optimize user financial decision-making.",
       ],
       tech: "Node.js, Express, React, D3.js, PostgreSQL",
       image: ExpTrk,
